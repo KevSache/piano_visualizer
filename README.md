@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Piano Visualizer
 
 Live (or recorded) MIDI rising-bar visualizer. Press a key and a colored bar grows upward at the width of that piano key; when you release, the bar keeps scrolling up at the same speed until it leaves the screen.
@@ -74,3 +75,6 @@ The binary is written to `dist/PianoVisualizer.exe`.
 - **No MIDI ports found** — plug in the controller, install its driver, or use a virtual MIDI cable (e.g. loopMIDI on Windows). Restart the app after connecting.
 - **Bars don’t appear** — confirm the selected port is receiving notes (check your DAW or MIDI monitor). Only notes in the piano range A0–C8 are drawn.
 - Live MIDI uses `pygame.midi` (no native MIDI compiler required). File playback uses `mido`.
+=======
+
+>>>>>>> 99e9aa592678927861085c7ad4b061682755fad3
